@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Integração Bitrix24</title>
+</head>
+<body>
+    <h1>Integração Bitrix24</h1>
+    <div id="auth-section">
+        <label for="domain">Seu Domínio Bitrix24:</label>
+        <input type="text" id="domain" placeholder="ex: suaempresa.bitrix24.com.br">
+        <button id="connect-btn">Conectar com Bitrix24</button>
+    </div>
+
+    <div id="data-section" style="display: none;">
+        <h2>Conectado!</h2>
+        <button id="get-deals-btn">Buscar Negócios</button>
+        <h3>Lista de Negócios:</h3>
+        <ul id="deals-list"></ul>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

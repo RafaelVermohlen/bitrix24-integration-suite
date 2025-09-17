@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+/packages/api-service/node_modules/
+
+# Environment variables - NUNCA envie seus segredos!
+.env
+*.env.local
+.env.*.local
+
+# Compiled TypeScript/JavaScript
+/packages/api-service/dist/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# VSCode configuration (ignora configurações de usuário, mas permite que settings.json e launch.json sejam compartilhados)
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Certificados SSL locais
+*.pem
